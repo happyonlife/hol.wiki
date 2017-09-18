@@ -3,7 +3,7 @@
 
 Regarding contributions to the Happy Onlife open-source project, we propose the following two possible ways to receive them.
 
-1. **Option 1** – Contributions through GitHub. This is usual process followed by developers in many open-source projects for providing technical contributions in the form of source code. The process would be the following:
+**Option 1** – Contributions through GitHub. This is usual process followed by developers in many open-source projects for providing technical contributions in the form of source code. The process would be the following:
 
   1.  Contributor clones the hol repository in github
 
@@ -13,10 +13,10 @@ Regarding contributions to the Happy Onlife open-source project, we propose the 
 
   4.  HOL Team evaluates the pull request and eventually accepts it, integrating the modifications and additions into the main branch
 	
-2. **Option 2** - Contributions by email. Less expert contributors can download the Happy Onlife project zip from github. HOL team also accepts contributions by email (to jrc-happyonlife@ec.europa.eu) in the form of either new/modified files (source code, images, etc) in a ZIP file or a set of diff files with the changes/additions.
+**Option 2** - Contributions by email. Less expert contributors can download the Happy Onlife project zip from github. HOL team also accepts contributions by email (to jrc-happyonlife@ec.europa.eu) in the form of either new/modified files (source code, images, etc) in a ZIP file or a set of diff files with the changes/additions.
 After HOL team evaluates the changes received, they will be pushed to the github repository on behalf of the contributor. Credits to the contributor will be provided in the commit message.
 
-In both cases, contributions to Happy Onlife open-source project will be credited in the main readme text of the open-source project, the Contributions.txt file and the ‘About’ page inside the game.
+In both cases, contributions to Happy Onlife open-source project will be credited in the main readme text of the open-source project, the Contributions.txt file and the ‘About’ page inside the game. To this end, please provide a name and a date for attributing the credits.
 
 **Instructions for proposing new content**
 
